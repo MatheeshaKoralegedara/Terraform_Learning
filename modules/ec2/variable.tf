@@ -1,0 +1,3 @@
+variable "AMI_ID" {
+    
+}
